@@ -1,0 +1,46 @@
+# Credentials and machine-specific configuration
+.env
+.env.*
+!.env.example
+settings.json
+*.pem
+*.key
+
+# Python virtual environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Generated research, data, exported media and private backups
+data/
+transcripts/
+analyses/
+backups/
+exports/
+clips/
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.mp4
+*.mkv
+*.webm
+*.mov
+*.mp3
+*.wav
+*.srt
+*.vtt
+
+# Developer/editor files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+
+# Local output
+*.zip
