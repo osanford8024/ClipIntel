@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "ClipIntel",
+  "version": "0.7.9.3",
+  "description": "Local video transcription and research assistant",
+  "permissions": [
+    "activeTab",
+    "storage",
+    "sidePanel",
+    "tabs",
+    "scripting"
+  ],
+  "host_permissions": [
+    "http://127.0.0.1:8765/*",
+    "https://*.youtube.com/*",
+    "https://*.rumble.com/*",
+    "https://youtu.be/*"
+  ],
+  "action": {
+    "default_title": "Open ClipIntel"
+  },
+  "side_panel": {
+    "default_path": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}

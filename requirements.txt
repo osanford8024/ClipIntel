@@ -1,0 +1,9 @@
+# Development baseline; versions other than av are not locked yet.
+fastapi
+uvicorn
+python-dotenv
+yt-dlp
+curl_cffi
+faster-whisper
+av==16.0.1
+google-genai
